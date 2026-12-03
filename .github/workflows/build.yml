@@ -2,10 +2,10 @@ name: Build & Package
 
 on:
   push:
-    branches: [main]
+    branches: [main, smart-hardware-compat]
     tags: ['v*']
   pull_request:
-    branches: [main]
+    branches: [main, smart-hardware-compat]
   workflow_dispatch:
 
 permissions:
