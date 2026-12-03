@@ -1,0 +1,11 @@
+{
+  "name": "smart-hardware-compat-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "productName": "智能硬件多终端兼容管理系统",
+  "description": "智能硬件多终端兼容管理系统与技术服务",
+  "main": "main.cjs",
+  "devDependencies": {
+    "electron": "^43.4.1"
+  }
+}
