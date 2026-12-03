@@ -65,10 +65,6 @@ jobs:
           npm ci
           npm run build
 
-      - name: 安装 Electron
-        run: npm install
-        working-directory: desktop
-
       - name: electron-builder 打包
         run: npx electron-builder ${{ matrix.args }} --config electron-builder.yml --publish never
 
